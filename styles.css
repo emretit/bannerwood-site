@@ -1,0 +1,22 @@
+@font-face{font-family:"Barlow Condensed";src:url("assets/BarlowCondensed-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+:root{color-scheme:light;--ink:#352417;--paper:#fff8eb;--wood:#533721;--edge:#be9a6d;--link:#70421e}
+*{box-sizing:border-box}
+body{margin:0;background:#e8d6b7;color:var(--ink);font:400 1.25rem/1.55 "Barlow Condensed",sans-serif}
+header,main,footer{max-width:48rem;margin:auto;padding:1.5rem clamp(1rem,5vw,3rem)}
+header{background:var(--wood);color:var(--paper);border-bottom:4px solid var(--edge)}
+.brand{font-size:2rem;line-height:1.2;margin:0 0 1rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit}
+main{background:var(--paper);min-height:65vh;padding-top:2rem;padding-bottom:3rem}
+h1{font-size:clamp(2.2rem,7vw,3rem);line-height:1.1;margin:0 0 1rem;font-weight:400;text-wrap:balance}
+h2{font-size:1.6rem;line-height:1.25;margin:2rem 0 .5rem;font-weight:400}
+p{margin:.5rem 0 1rem;max-width:70ch}
+a{color:var(--link);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+[aria-current=page]{text-decoration-thickness:3px}
+.date,footer{font-size:1.1rem}
+.notice{padding:1rem;border:1px solid var(--edge);background:#f3e5cc}
+footer{border-top:1px solid var(--edge)}
+::selection{background:var(--wood);color:var(--paper)}
+@media(min-width:48rem){header{margin-top:2rem}footer{margin-bottom:2rem}}
